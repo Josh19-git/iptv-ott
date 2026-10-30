@@ -841,7 +841,7 @@ http://136.239.158.30:6610/001/2/ch00000090990000001353/manifest.mpd?AuthInfo=v8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=27059dc8b75841e7a511e67d5e069ae2:b7217f85cb0a1dd7113ed307c363d0df
+#KODIPROP:inputstream.adaptive.license_key=73f8c2915d644e70b2189a3c6d7f2045:fb199597a99e601c9bc8767a1b20312b
 https://ucdn.mediaquest.com.ph/bpk-tv/pl_sdi1/default/index.mpd
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://iyad.click/images/pilipinas_live_209.png" channel-number="" group-title="Pilipinas Live", Pilipinas Live 2
@@ -855,14 +855,14 @@ https://ucdn.mediaquest.com.ph/bpk-tv/pl_sdi2/default/index.mpd
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0c16d5962a22494db502b3453f891208:acaed175b981b34ae9b5cb0130506854
+#KODIPROP:inputstream.adaptive.license_key=c2f8d6917a354e60b2196d3c5a8f9042:2f593fbabad7a9f968c9fec691d59806
 https://ucdn.mediaquest.com.ph/bpk-tv/pl_sdi3/default/index.mpd
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://iyad.click/images/pilipinas_live_209.png" channel-number="" group-title="Pilipinas Live", Pilipinas Live 4
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c3050cba95c945418efa3aedbc69cff7:988e7fade0828273472e24545d0cfa4c
+#KODIPROP:inputstream.adaptive.license_key=e9a4d6316c854b008f175d3a7e2c9048:d7e06c12d35cfd2e13d8f3d3094941a3
 https://ucdn.mediaquest.com.ph/bpk-tv/pl_sdi4/default/index.mpd
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://iyad.click/images/pilipinas_live_209.png" channel-number="" group-title="Pilipinas Live", Pilipinas Live 5
@@ -876,7 +876,7 @@ https://ucdn.mediaquest.com.ph/bpk-tv/pl_sdi5/default/index.mpd
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=02d5f086706e407e9343c040ac7fb5b8:9d7e088bf7fffc9297ab3a02f0ce9a72
+#KODIPROP:inputstream.adaptive.license_key=f3d8a6915c724b609e146a7f3c2d8049:20b4724a4d406c3a89c7b0d7084626a0
 https://ucdn.mediaquest.com.ph/bpk-tv/pl_sdi6/default/index.mpd
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://iyad.click/images/pilipinas_live_209.png" channel-number="" group-title="Pilipinas Live", Pilipinas Live 7
@@ -897,7 +897,7 @@ https://ucdn.mediaquest.com.ph/bpk-tv/pl_sdi8/default/index.mpd
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1c7b9a2af9ad4076b155f06269b6adc2:ed6a8b11738cd27c0bee2d9e3fee178a
+#KODIPROP:inputstream.adaptive.license_key=1c8e5a927d434f60b2196a3c9e5d8041:33af0fd38e463d1c747a2cb0b203c42e
 https://ucdn.mediaquest.com.ph/bpk-tv/pl_sdi9/default/index.mpd
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://iyad.click/images/pilipinas_live_209.png" channel-number="" group-title="Pilipinas Live", Pilipinas Live 10
